@@ -1,0 +1,21 @@
+# results and helper files
+runs/
+result.jpg
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# photos and training data stay private
+food_dataset_split/
+dark_test_photos/
+box_review/
+plate_boxes_backup/
+test_results/
+modal_runs/
+test_photos/*
+!test_photos/dinner.jpg
+!test_photos/breakfast.jpg
+
+# only the published model
+*.pt
+!model/food_yolo26n.pt
